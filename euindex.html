@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MCTecnologias — soluções em rastreamento veicular para acompanhar e proteger seu veículo.">
+<meta name="theme-color" content="#0b0f14">
+<meta property="og:title" content="MCTecnologias — Rastreamento veicular">
+<meta property="og:description" content="Conheça as soluções de rastreamento veicular da MCTecnologias.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23060a14'/%3E%3Ccircle cx='50' cy='50' r='38' fill='none' stroke='%23ffc82e' stroke-width='3' opacity='.3'/%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23ffc82e' stroke-width='3' opacity='.6'/%3E%3Ccircle cx='50' cy='50' r='12' fill='%23ffc82e'/%3E%3Cpath d='M50 6v8M50 86v8M6 50h8M86 50h8' stroke='%23ffc82e' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>MCTecnologias — Rastreamento Veicular</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@400;500;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NOISE OVERLAY -->
+<div class="noise" aria-hidden="true"></div>
+
+<!-- GRID OVERLAY -->
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<!-- ====================== NAV ====================== -->
+<header class="nav">
+  <div class="nav-inner">
+    <a href="#" class="brand">
+      <div class="brand-mark">
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5" opacity=".3"/>
+          <circle cx="16" cy="16" r="9" stroke="currentColor" stroke-width="1.5" opacity=".6"/>
+          <circle cx="16" cy="16" r="3" fill="currentColor"/>
+          <path d="M16 2v4M16 26v4M2 16h4M26 16h4" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">MC<em>TECNOLOGIAS</em></span>
+        <span class="brand-sub">RASTREAMENTO VEICULAR</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="nav-links" aria-label="Navegação principal">
+      <a href="#servicos" data-hover="01"><span>Serviços</span></a>
+      <a href="#tecnologia" data-hover="02"><span>Tecnologia</span></a>
+      <a href="#planos" data-hover="03"><span>Planos</span></a>
+      <a href="#app" data-hover="04"><span>Plataforma</span></a>
+      <a href="#contato" data-hover="05"><span>Contato</span></a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="nav-status">
+        <span class="pulse"></span>
+        <span>Central ativa</span>
+      </div>
+      <a href="https://wa.me/5567992124996" class="btn-primary nav-cta" target="_blank" rel="noopener noreferrer">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 0C5.382 0 .007 5.377.007 12.026c0 2.123.554 4.189 1.609 6.015L0 24l6.104-1.598A12.03 12.03 0 0012.031 24c6.649 0 12.023-5.377 12.023-12.026S18.68 0 12.031 0zm5.489 14.428c-.3-.15-1.775-.876-2.05-.975-.275-.1-.475-.15-.675.15s-.775.975-.95 1.175-.35.225-.65.075c-.3-.15-1.265-.466-2.41-1.488-.89-.794-1.491-1.774-1.666-2.074s-.019-.462.132-.611c.136-.134.3-.35.45-.524.15-.175.2-.3.3-.5.1-.2.05-.374-.025-.524-.075-.15-.675-1.626-.925-2.225-.243-.584-.49-.505-.675-.514-.175-.009-.375-.011-.575-.011-.2 0-.525.074-.8.374s-1.05 1.025-1.05 2.5 1.075 2.9 1.225 3.1c.15.2 2.115 3.225 5.125 4.523.716.309 1.275.494 1.71.632.718.229 1.371.197 1.888.12.576-.086 1.775-.725 2.026-1.425.249-.7.249-1.3.174-1.425-.075-.125-.274-.2-.574-.35z"/></svg>
+        <span>Falar agora</span>
+      </a>
+    </div>
+
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ====================== HERO ====================== -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="radar">
+      <div class="radar-ring r1"></div>
+      <div class="radar-ring r2"></div>
+      <div class="radar-ring r3"></div>
+      <div class="radar-ring r4"></div>
+      <div class="radar-sweep"></div>
+      <div class="radar-dot d1"></div>
+      <div class="radar-dot d2"></div>
+      <div class="radar-dot d3"></div>
+      <div class="radar-dot d4"></div>
+    </div>
+  </div>
+
+  <div class="hero-inner">
+    <div class="hero-meta">
+      <div class="meta-item">
+        <span class="meta-dot"></span>
+        <span class="meta-label">LAT -20.4428 · LON -54.6464</span>
+      </div>
+      <div class="meta-item">
+        <span>ATENDIMENTO MCTecnologias</span>
+      </div>
+      <div class="meta-item">
+        <span>SOLUÇÕES EM RASTREAMENTO VEICULAR</span>
+      </div>
+    </div>
+
+    <div class="hero-grid">
+      <div class="hero-left">
+        <div class="hero-eyebrow">
+          <span class="eyebrow-tag">◉ OPERAÇÃO ATIVA 24/7</span>
+          <span class="eyebrow-rating"><em>Atendimento personalizado</em></span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hl-1">Você no</span>
+          <span class="hl-2">comando.</span>
+          <span class="hl-3">Seu veículo</span>
+          <span class="hl-4"><em>sob controle.</em></span>
+        </h1>
+
+        <p class="hero-desc">
+          Rastreamento veicular inteligente com tecnologia 4G e cobertura em territorio nacional.
+          A MCTecnologias oferece soluções em rastreamento veicular para você acompanhar seu veículo com mais tranquilidade e praticidade.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="https://wa.me/5567992124996" class="btn-primary btn-lg" target="_blank" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 0C5.382 0 .007 5.377.007 12.026c0 2.123.554 4.189 1.609 6.015L0 24l6.104-1.598A12.03 12.03 0 0012.031 24c6.649 0 12.023-5.377 12.023-12.026S18.68 0 12.031 0zm5.489 14.428c-.3-.15-1.775-.876-2.05-.975-.275-.1-.475-.15-.675.15s-.775.975-.95 1.175-.35.225-.65.075c-.3-.15-1.265-.466-2.41-1.488-.89-.794-1.491-1.774-1.666-2.074s-.019-.462.132-.611c.136-.134.3-.35.45-.524.15-.175.2-.3.3-.5.1-.2.05-.374-.025-.524-.075-.15-.675-1.626-.925-2.225-.243-.584-.49-.505-.675-.514-.175-.009-.375-.011-.575-.011-.2 0-.525.074-.8.374s-1.05 1.025-1.05 2.5 1.075 2.9 1.225 3.1c.15.2 2.115 3.225 5.125 4.523.716.309 1.275.494 1.71.632.718.229 1.371.197 1.888.12.576-.086 1.775-.725 2.026-1.425.249-.7.249-1.3.174-1.425-.075-.125-.274-.2-.574-.35z"/></svg>
+            <span>Falar no WhatsApp</span>
+          </a>
+          <a href="#planos" class="btn-ghost btn-lg">
+            <span>Ver planos</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-price-block"><div class="hpb-divider"></div><div class="hpb-content"><div class="hpb-label">Atendimento comercial</div><div class="hpb-value"><span class="hpb-num" style="font-size:clamp(1.4rem,3vw,2.2rem)">Consulte seu plano</span></div><div class="hpb-note"><span>Fale com a MCTecnologias</span></div></div></div>
+      </div>
+      <!-- RIGHT: Command Center -->
+      <div class="hero-right">
+        <div class="cc-card">
+          <div class="cc-header">
+            <div class="cc-title">
+              <span class="cc-dot-live"></span>
+              <span>PRÉVIA ILUSTRATIVA</span>
+            </div>
+            <div class="cc-time" id="cc-time">00:00:00</div>
+          </div>
+
+          <div class="cc-map">
+            <!-- Stylized map with grid -->
+            <svg class="cc-map-svg" viewBox="0 0 400 280" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <pattern id="mapgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,200,46,.08)" stroke-width="0.5"/>
+                </pattern>
+                <linearGradient id="routegrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ffc82e" stop-opacity="0"/>
+                  <stop offset="50%" stop-color="#ffc82e" stop-opacity="1"/>
+                  <stop offset="100%" stop-color="#ffc82e" stop-opacity="0.3"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="280" fill="url(#mapgrid)"/>
+
+              <!-- Major roads -->
+              <path d="M 0 140 Q 100 130 200 145 T 400 150" stroke="rgba(255,255,255,.12)" stroke-width="8" fill="none"/>
+              <path d="M 180 0 Q 190 100 200 145 Q 210 200 230 280" stroke="rgba(255,255,255,.12)" stroke-width="6" fill="none"/>
+              <path d="M 0 80 L 400 95" stroke="rgba(255,255,255,.08)" stroke-width="3" fill="none"/>
+              <path d="M 0 210 L 400 220" stroke="rgba(255,255,255,.08)" stroke-width="3" fill="none"/>
+
+              <!-- Route (vehicle path) -->
+              <path class="cc-route" d="M 50 230 Q 120 200 160 170 T 250 130 Q 300 110 350 90" stroke="url(#routegrad)" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-dasharray="4 4"/>
+
+              <!-- Start point -->
+              <circle cx="50" cy="230" r="4" fill="#ffc82e" opacity=".6"/>
+              <circle cx="50" cy="230" r="8" fill="none" stroke="#ffc82e" stroke-width="1" opacity=".4"/>
+
+              <!-- Other vehicles (dim) -->
+              <circle cx="90" cy="110" r="3" fill="#6b7785"/>
+              <circle cx="280" cy="200" r="3" fill="#6b7785"/>
+              <circle cx="340" cy="50" r="3" fill="#6b7785"/>
+              <circle cx="120" cy="50" r="3" fill="#6b7785"/>
+
+              <!-- Main vehicle (animated pin) -->
+              <g class="cc-pin" transform="translate(350,90)">
+                <circle r="18" fill="#ffc82e" opacity="0.15" class="pin-pulse"/>
+                <circle r="10" fill="#ffc82e" opacity="0.3"/>
+                <circle r="5" fill="#ffc82e"/>
+                <circle r="2" fill="#0b0f14"/>
+              </g>
+            </svg>
+
+            <div class="cc-overlay-tl">
+              <div class="cco-label">VEÍCULO</div>
+              <div class="cco-value">HSE-0000</div>
+            </div>
+            <div class="cc-overlay-tr">
+              <div class="cco-label">STATUS</div>
+              <div class="cco-value green">● EM MOVIMENTO</div>
+            </div>
+            <div class="cc-overlay-br">
+              <div class="cco-label">VELOCIDADE</div>
+              <div class="cco-value">42 <small>km/h</small></div>
+            </div>
+          </div>
+
+          <div class="cc-metrics">
+            <div class="cc-metric">
+              <div class="ccm-label">Online</div>
+              <div class="ccm-val"><strong>12</strong><small>/14</small></div>
+            </div>
+            <div class="cc-metric">
+              <div class="ccm-label">Alertas</div>
+              <div class="ccm-val"><strong>3</strong><small>hoje</small></div>
+            </div>
+            <div class="cc-metric">
+              <div class="ccm-label">Cobertura</div>
+              <div class="ccm-val"><strong>4G</strong><small>global</small></div>
+            </div>
+            <div class="cc-metric">
+              <div class="ccm-label">Uptime</div>
+              <div class="ccm-val"><strong>99.9</strong><small>%</small></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cc-ticker">
+          <div class="cc-ticker-track">
+            <span>◉ PROTOCOLO GT06 ATIVO</span>
+            <span>◉ LATÊNCIA 180ms</span>
+            <span>◉ SINAL GPS 98%</span>
+            <span>◉ BATERIA 12.8V</span>
+            <span>◉ CERCA VIRTUAL OK</span>
+            <span>◉ PROTOCOLO GT06 ATIVO</span>
+            <span>◉ LATÊNCIA 180ms</span>
+            <span>◉ SINAL GPS 98%</span>
+            <span>◉ BATERIA 12.8V</span>
+            <span>◉ CERCA VIRTUAL OK</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== LOGOS / CLIENTS ====================== -->
+<section class="strip">
+  <div class="strip-inner">
+    <div class="strip-label">CONFIANÇA DE QUEM ENTENDE</div>
+    <div class="strip-track">
+      <span>TRANSPORTADORAS</span>
+      <span class="dot">◆</span>
+      <span>FROTAS CORPORATIVAS</span>
+      <span class="dot">◆</span>
+      <span>LOCADORAS</span>
+      <span class="dot">◆</span>
+      <span>PARTICULARES</span>
+      <span class="dot">◆</span>
+      <span>ENTREGAS</span>
+      <span class="dot">◆</span>
+      <span>CONCESSIONÁRIAS</span>
+      <span class="dot">◆</span>
+      <span>AGRONEGÓCIO</span>
+      <span class="dot">◆</span>
+      <span>TRANSPORTADORAS</span>
+      <span class="dot">◆</span>
+      <span>FROTAS CORPORATIVAS</span>
+      <span class="dot">◆</span>
+      <span>LOCADORAS</span>
+      <span class="dot">◆</span>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== DIFERENCIAIS ====================== -->
+<section class="stats"><div class="stats-inner">
+  <div class="stat"><div class="stat-num">24<em>h</em></div><div class="stat-label">Acompanhamento<br><small>conforme plano contratado</small></div></div>
+  <div class="stat"><div class="stat-num">GPS</div><div class="stat-label">Rastreamento<br><small>veicular</small></div></div>
+  <div class="stat"><div class="stat-num">MC</div><div class="stat-label">Atendimento<br><small>personalizado</small></div></div>
+  <div class="stat"><div class="stat-num">1:1</div><div class="stat-label">Contato direto<br><small>com nossa equipe</small></div></div>
+</div></section>
+
+<!-- ====================== SERVIÇOS ====================== -->
+<section id="servicos" class="section services">
+  <div class="section-head">
+    <div class="sec-label">[ 01 ] SERVIÇOS</div>
+    <h2 class="sec-title">
+      Proteção que trabalha<br>
+      <em>enquanto você dorme.</em>
+    </h2>
+    <p class="sec-desc">Seis camadas de segurança integradas em uma única plataforma. Pensadas por quem conhece frota, engenharia e o dia-a-dia do brasileiro no trânsito.</p>
+  </div>
+
+  <div class="svc-grid">
+    <article class="svc-card svc-big">
+      <div class="svc-num">01</div>
+      <div class="svc-icon">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="20" cy="20" r="18"/>
+          <circle cx="20" cy="20" r="12"/>
+          <circle cx="20" cy="20" r="6"/>
+          <circle cx="20" cy="20" r="1.5" fill="currentColor"/>
+          <path d="M20 2v4M20 34v4M2 20h4M34 20h4"/>
+        </svg>
+      </div>
+      <h3 class="svc-title">Rastreamento 24/7</h3>
+      <p class="svc-desc">Monitoramento ininterrupto em tempo real. Seu veículo não some do mapa — nunca. Atualizações de posição a cada 10 segundos via tecnologia 4G de última geração.</p>
+      <ul class="svc-list">
+        <li>→ Histórico completo de rotas</li>
+        <li>→ Paradas, velocidade e trajeto</li>
+        <li>→ Cobertura em territorio nacional</li>
+      </ul>
+    </article>
+
+    <article class="svc-card">
+      <div class="svc-num">02</div>
+      <div class="svc-icon">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <rect x="9" y="18" width="22" height="16" rx="2"/>
+          <path d="M14 18v-6a6 6 0 0 1 12 0v6"/>
+          <circle cx="20" cy="26" r="2" fill="currentColor"/>
+        </svg>
+      </div>
+      <h3 class="svc-title">Bloqueio remoto</h3>
+      <p class="svc-desc">Desligue o motor à distância em segundos. Controle total em caso de furto, roubo ou emergência — direto do app ou da central.</p>
+    </article>
+
+    <article class="svc-card">
+      <div class="svc-num">03</div>
+      <div class="svc-icon">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M20 6a10 10 0 0 0-10 10v6l-3 4h26l-3-4v-6a10 10 0 0 0-10-10z"/>
+          <path d="M16 30a4 4 0 0 0 8 0"/>
+        </svg>
+      </div>
+      <h3 class="svc-title">Alerta de ignição</h3>
+      <p class="svc-desc">Notificação imediata toda vez que o veículo for ligado ou desligado. Saiba exatamente quando e onde.</p>
+    </article>
+
+    <article class="svc-card">
+      <div class="svc-num">04</div>
+      <div class="svc-icon">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M22 4L10 22h8l-2 14 12-18h-8z" fill="currentColor" fill-opacity=".15"/>
+        </svg>
+      </div>
+      <h3 class="svc-title">Proteção de bateria</h3>
+      <p class="svc-desc">Aviso automático se o cabo de bateria for desconectado. Tentativa de sabotagem? Você sabe antes do ladrão.</p>
+    </article>
+
+    <article class="svc-card">
+      <div class="svc-num">05</div>
+      <div class="svc-icon">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M6 10l10-4 8 4 10-4v24l-10 4-8-4-10 4z"/>
+          <path d="M16 6v24M24 10v24"/>
+        </svg>
+      </div>
+      <h3 class="svc-title">Cerca virtual</h3>
+      <p class="svc-desc">Defina áreas autorizadas de circulação. Alerta instantâneo quando o veículo sair do perímetro — ideal para frotas e filhos com carro.</p>
+    </article>
+
+    <article class="svc-card svc-highlight">
+      <div class="svc-num">06</div>
+      <div class="svc-icon">
+        <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.5">
+          <circle cx="20" cy="20" r="14"/>
+          <circle cx="20" cy="20" r="6" fill="currentColor"/>
+        </svg>
+      </div>
+      <h3 class="svc-title">Visão por status</h3>
+      <p class="svc-desc">Verde, amarelo, vermelho. Gestão visual da frota inteira em um único olhar — sem planilhas, sem confusão.</p>
+      <div class="svc-badge">NOVO</div>
+    </article>
+  </div>
+</section>
+
+<!-- ====================== COMO FUNCIONA ====================== -->
+<section id="tecnologia" class="section how">
+  <div class="section-head">
+    <div class="sec-label">[ 02 ] COMO FUNCIONA</div>
+    <h2 class="sec-title">Do primeiro contato ao<br><em>seu veículo no mapa</em></h2>
+    <p class="sec-desc">Quatro etapas. Rápido, discreto, profissional. Sem enrolação.</p>
+  </div>
+
+  <div class="how-timeline">
+    <div class="how-line" aria-hidden="true"></div>
+
+    <div class="how-step">
+      <div class="hs-head">
+        <div class="hs-num">01</div>
+        <div class="hs-code">/ ~00:03min</div>
+      </div>
+      <h3 class="hs-title">Contato</h3>
+      <p class="hs-desc">Você fala no WhatsApp, informa quantos veículos e já recebe proposta na hora. Sem robô, sem formulário infinito.</p>
+    </div>
+
+    <div class="how-step">
+      <div class="hs-head">
+        <div class="hs-num">02</div>
+        <div class="hs-code">/ ~45min</div>
+      </div>
+      <h3 class="hs-title">Instalação</h3>
+      <p class="hs-desc">Nosso técnico vai até você. Instalação discreta, profissional, sem furo ou dano no seu carro. Garagem, trabalho ou casa.</p>
+    </div>
+
+    <div class="how-step">
+      <div class="hs-head">
+        <div class="hs-num">03</div>
+        <div class="hs-code">/ ~05min</div>
+      </div>
+      <h3 class="hs-title">Ativação</h3>
+      <p class="hs-desc">Login da plataforma entregue no ato. App Android, iOS ou web — seu veículo aparece no mapa imediatamente.</p>
+    </div>
+
+    <div class="how-step">
+      <div class="hs-head">
+        <div class="hs-num">04</div>
+        <div class="hs-code">/ sempre</div>
+      </div>
+      <h3 class="hs-title">Rastreia sem parar</h3>
+      <p class="hs-desc">Funciona 24h, 7 dias por semana, 365 dias por ano. Em todo o território nacional. Todos os dias. Sem exceção.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== PARA QUEM ====================== -->
+<section class="section for-who">
+  <div class="section-head">
+    <div class="sec-label">[ 03 ] PARA QUEM É</div>
+    <h2 class="sec-title">Solução certa<br><em>pro seu perfil</em></h2>
+  </div>
+
+  <div class="fw-grid">
+    <div class="fw-card">
+      <div class="fw-head">
+        <span class="fw-tag">01 — PESSOA FÍSICA</span>
+        <div class="fw-price">Sob consulta</div>
+      </div>
+      <h3 class="fw-title">Seu carro,<br>protegido 24h.</h3>
+      <p class="fw-desc">Consulte a MCTecnologias para conhecer as opções de rastreamento adequadas ao seu veículo.</p>
+      <ul class="fw-list">
+        <li><span>✓</span> Saiba onde seu carro está a qualquer hora</li>
+        <li><span>✓</span> Alerta quando o carro for ligado</li>
+        <li><span>✓</span> Bloqueio remoto em caso de furto</li>
+        <li><span>✓</span> Instalação no local que você indicar</li>
+        <li><span>✓</span> App Android e iOS fácil de usar</li>
+        <li><span>✓</span> Suporte humano no WhatsApp</li>
+      </ul>
+      <a href="https://wa.me/5567992124996" class="btn-outline" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 0C5.382 0 .007 5.377.007 12.026c0 2.123.554 4.189 1.609 6.015L0 24l6.104-1.598A12.03 12.03 0 0012.031 24c6.649 0 12.023-5.377 12.023-12.026S18.68 0 12.031 0zm5.489 14.428c-.3-.15-1.775-.876-2.05-.975-.275-.1-.475-.15-.675.15s-.775.975-.95 1.175-.35.225-.65.075c-.3-.15-1.265-.466-2.41-1.488-.89-.794-1.491-1.774-1.666-2.074s-.019-.462.132-.611c.136-.134.3-.35.45-.524.15-.175.2-.3.3-.5.1-.2.05-.374-.025-.524-.075-.15-.675-1.626-.925-2.225-.243-.584-.49-.505-.675-.514-.175-.009-.375-.011-.575-.011-.2 0-.525.074-.8.374s-1.05 1.025-1.05 2.5 1.075 2.9 1.225 3.1c.15.2 2.115 3.225 5.125 4.523.716.309 1.275.494 1.71.632.718.229 1.371.197 1.888.12.576-.086 1.775-.725 2.026-1.425.249-.7.249-1.3.174-1.425-.075-.125-.274-.2-.574-.35z"/></svg>
+        <span>Contratar plano individual</span>
+      </a>
+    </div>
+
+    <div class="fw-card fw-featured">
+      <div class="fw-featured-tag">FOCO PRINCIPAL</div>
+      <div class="fw-head">
+        <span class="fw-tag">02 — EMPRESA / FROTA</span>
+        <div class="fw-price">Sob consulta</div>
+      </div>
+      <h3 class="fw-title">Controle total<br>da sua frota.</h3>
+      <p class="fw-desc">Para gestores que precisam de dados, relatórios e visibilidade. Desconto progressivo por quantidade de veículos.</p>
+      <ul class="fw-list">
+        <li><span>✓</span> Todos os veículos em uma única plataforma</li>
+        <li><span>✓</span> Relatórios de rotas, distância e histórico</li>
+        <li><span>✓</span> Cerca virtual por veículo ou grupo</li>
+        <li><span>✓</span> Alerta de ignição para controle de jornada</li>
+        <li><span>✓</span> Planos corporativos com desconto por frota</li>
+        <li><span>✓</span> Suporte comercial seg–sex 08h–18h</li>
+      </ul>
+      <a href="https://wa.me/5567992124996" class="btn-primary" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 0C5.382 0 .007 5.377.007 12.026c0 2.123.554 4.189 1.609 6.015L0 24l6.104-1.598A12.03 12.03 0 0012.031 24c6.649 0 12.023-5.377 12.023-12.026S18.68 0 12.031 0zm5.489 14.428c-.3-.15-1.775-.876-2.05-.975-.275-.1-.475-.15-.675.15s-.775.975-.95 1.175-.35.225-.65.075c-.3-.15-1.265-.466-2.41-1.488-.89-.794-1.491-1.774-1.666-2.074s-.019-.462.132-.611c.136-.134.3-.35.45-.524.15-.175.2-.3.3-.5.1-.2.05-.374-.025-.524-.075-.15-.675-1.626-.925-2.225-.243-.584-.49-.505-.675-.514-.175-.009-.375-.011-.575-.011-.2 0-.525.074-.8.374s-1.05 1.025-1.05 2.5 1.075 2.9 1.225 3.1c.15.2 2.115 3.225 5.125 4.523.716.309 1.275.494 1.71.632.718.229 1.371.197 1.888.12.576-.086 1.775-.725 2.026-1.425.249-.7.249-1.3.174-1.425-.075-.125-.274-.2-.574-.35z"/></svg>
+        <span>Solicitar proposta corporativa</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== PLANOS ====================== -->
+<section id="planos" class="section pricing"><div class="section-head center"><div class="sec-label">PLANOS E CONDIÇÕES</div><h2 class="sec-title">A solução ideal<br><em>para seu veículo ou frota.</em></h2><p class="sec-desc">Entre em contato para consultar valores, disponibilidade, equipamentos e condições de instalação.</p></div><div class="price-card"><div class="pc-header"><div class="pc-tag">MCTecnologias</div><div class="pc-title">Rastreamento veicular</div></div><div class="pc-price-row"><div class="pc-main"><div class="pc-prefix">Planos e valores</div><div class="pc-value"><span class="pc-num" style="font-size:2rem">Sob consulta</span></div><div class="pc-equiv">Atendimento personalizado</div></div><div class="pc-cta-block"><a href="https://wa.me/5567992124996?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20rastreamento%20veicular." class="btn-primary btn-xl" target="_blank" rel="noopener noreferrer"><span>Consultar pelo WhatsApp</span></a></div></div></div></section>
+
+<!-- ====================== APP / PLATAFORMA ====================== -->
+<section id="app" class="section platform">
+  <div class="platform-grid">
+    <div class="pt-content">
+      <div class="sec-label">[ 05 ] PLATAFORMA</div>
+      <h2 class="sec-title">Rastreie de<br><em>qualquer lugar.</em></h2>
+      <p class="sec-desc">Interface desenhada para ser rápida, clara e útil. Sem firula, sem curva de aprendizado. Em minutos você domina.</p>
+
+      <div class="pt-features">
+        <div class="ptf">
+          <div class="ptf-num">01</div>
+          <div class="ptf-content">
+            <h4>Status por cor, na hora</h4>
+            <p>Verde = ligado. Vermelho = desligado. Amarelo = alerta. Gestão visual instantânea.</p>
+          </div>
+        </div>
+        <div class="ptf">
+          <div class="ptf-num">02</div>
+          <div class="ptf-content">
+            <h4>Alertas push em tempo real</h4>
+            <p>Ignição, bateria, cerca virtual — tudo direto no celular, sem depender de e-mail.</p>
+          </div>
+        </div>
+        <div class="ptf">
+          <div class="ptf-num">03</div>
+          <div class="ptf-content">
+            <h4>Histórico completo</h4>
+            <p>Rota, velocidade, paradas — de qualquer período. Até 12 meses guardados.</p>
+          </div>
+        </div>
+        <div class="ptf">
+          <div class="ptf-num">04</div>
+          <div class="ptf-content">
+            <h4>Bloqueio com 1 toque</h4>
+            <p>Bloqueie o motor direto pelo app. Confirmação em dois passos para segurança.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-badges">
+        <a href="#" class="pt-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-1.0002 0-.5509.4482-.9995.9993-.9995.5511 0 .9993.4486.9993.9995 0 .5516-.4482 1.0002-.9993 1.0002m-11.046 0c-.5511 0-.9993-.4486-.9993-1.0002 0-.5509.4482-.9995.9993-.9995.5511 0 .9993.4486.9993.9995 0 .5516-.4482 1.0002-.9993 1.0002m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5676-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3432-4.1021-2.6889-7.5743-6.1185-9.4396"/></svg>
+          <div>
+            <span class="ptb-s">Android</span>
+            <span class="ptb-n">Google Play</span>
+          </div>
+        </a>
+        <a href="#" class="pt-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          <div>
+            <span class="ptb-s">iPhone</span>
+            <span class="ptb-n">App Store</span>
+          </div>
+        </a>
+        <a href="#" class="pt-badge">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M8 22h8M12 18v4"/></svg>
+          <div>
+            <span class="ptb-s">Navegador</span>
+            <span class="ptb-n">Acesso Web</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <div class="pt-phone">
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="ps-status">
+            <span class="ps-time">09:55</span>
+            <div class="ps-icons">
+              <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><rect x="0" y="7" width="2" height="3"/><rect x="3" y="5" width="2" height="5"/><rect x="6" y="3" width="2" height="7"/><rect x="9" y="0" width="2" height="10"/></svg>
+              <svg width="14" height="10" viewBox="0 0 14 10" fill="currentColor"><path d="M7 1C4 1 1.5 2 0 4l7 6 7-6c-1.5-2-4-3-7-3z" opacity=".7"/></svg>
+              <svg width="20" height="10" viewBox="0 0 20 10" fill="none" stroke="currentColor" stroke-width="1"><rect x="0.5" y="1" width="16" height="8" rx="1.5"/><rect x="2" y="2.5" width="11" height="5" rx="0.5" fill="currentColor"/><rect x="17" y="3.5" width="2" height="3" rx="0.5" fill="currentColor"/></svg>
+            </div>
+          </div>
+
+          <div class="ps-header">
+            <div class="ps-back">←</div>
+            <div class="ps-title">Frota · Rastreamento</div>
+            <div class="ps-menu">⋯</div>
+          </div>
+
+          <div class="ps-map">
+            <svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <pattern id="psgrid" width="18" height="18" patternUnits="userSpaceOnUse">
+                  <path d="M 18 0 L 0 0 0 18" fill="none" stroke="rgba(255,200,46,.06)" stroke-width="0.5"/>
+                </pattern>
+              </defs>
+              <rect width="300" height="260" fill="url(#psgrid)"/>
+              <path d="M -20 130 Q 80 120 150 135 T 320 140" stroke="rgba(255,255,255,.15)" stroke-width="10" fill="none"/>
+              <path d="M 150 -20 Q 155 100 155 140 Q 155 200 160 280" stroke="rgba(255,255,255,.15)" stroke-width="8" fill="none"/>
+              <path d="M -20 60 L 320 70" stroke="rgba(255,255,255,.08)" stroke-width="3" fill="none"/>
+              <path d="M -20 200 L 320 208" stroke="rgba(255,255,255,.08)" stroke-width="3" fill="none"/>
+              <path d="M 40 230 Q 90 180 150 140 T 240 80" stroke="#ffc82e" stroke-width="2" fill="none" stroke-dasharray="3 3" opacity=".9"/>
+              <circle cx="60" cy="80" r="4" fill="#6b7785"/>
+              <circle cx="220" cy="200" r="4" fill="#6b7785"/>
+              <circle cx="250" cy="60" r="4" fill="#6b7785"/>
+              <g transform="translate(150,135)">
+                <circle r="20" fill="#ffc82e" opacity="0.15" class="pin-pulse"/>
+                <circle r="10" fill="#ffc82e" opacity="0.3"/>
+                <circle r="5" fill="#ffc82e"/>
+                <circle r="2" fill="#0b0f14"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="ps-card">
+            <div class="psc-plate">
+              <span class="psc-model">PARATI 1.6 TRACKFIELD</span>
+              <span class="psc-number">HSE0000</span>
+            </div>
+            <div class="psc-addr">Rua Distrito Federal, 206 — Frente</div>
+            <div class="psc-tags">
+              <span class="psct psct-on">● EM MOVIMENTO</span>
+              <span class="psct">42 km/h</span>
+              <span class="psct">🔋 12.8V</span>
+            </div>
+            <div class="psc-metrics">
+              <div><small>ODÔMETRO</small><strong>14.823 km</strong></div>
+              <div><small>HORÍMETRO</small><strong>842h 15m</strong></div>
+            </div>
+          </div>
+
+          <div class="ps-tabs">
+            <div class="pst"><span>◉</span><em>Mapa</em></div>
+            <div class="pst active"><span>▣</span><em>Veículos</em></div>
+            <div class="pst"><span>▲</span><em>Alertas</em></div>
+            <div class="pst"><span>☰</span><em>Mais</em></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="phone-glow" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== DIFERENCIAIS ====================== -->
+<section class="section testimonials"><div class="section-head"><div class="sec-label">MCTecnologias</div><h2 class="sec-title">Mais tranquilidade<br><em>para acompanhar seu veículo.</em></h2><p class="sec-desc">Conte com uma solução de rastreamento veicular e atendimento próximo para conhecer a opção adequada à sua necessidade.</p></div></section>
+
+<!-- ====================== FAQ ====================== -->
+<section class="section faq">
+  <div class="faq-grid">
+    <div class="faq-head">
+      <div class="sec-label">[ 07 ] DÚVIDAS</div>
+      <h2 class="sec-title">Perguntas<br>frequentes.</h2>
+      <p class="sec-desc">Ainda com dúvidas? Fala direto com a gente no WhatsApp — respondemos em minutos.</p>
+      <a href="https://wa.me/5567992124996" class="btn-outline" target="_blank" rel="noopener noreferrer">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 0C5.382 0 .007 5.377.007 12.026c0 2.123.554 4.189 1.609 6.015L0 24l6.104-1.598A12.03 12.03 0 0012.031 24c6.649 0 12.023-5.377 12.023-12.026S18.68 0 12.031 0zm5.489 14.428c-.3-.15-1.775-.876-2.05-.975-.275-.1-.475-.15-.675.15s-.775.975-.95 1.175-.35.225-.65.075c-.3-.15-1.265-.466-2.41-1.488-.89-.794-1.491-1.774-1.666-2.074s-.019-.462.132-.611c.136-.134.3-.35.45-.524.15-.175.2-.3.3-.5.1-.2.05-.374-.025-.524-.075-.15-.675-1.626-.925-2.225-.243-.584-.49-.505-.675-.514-.175-.009-.375-.011-.575-.011-.2 0-.525.074-.8.374s-1.05 1.025-1.05 2.5 1.075 2.9 1.225 3.1c.15.2 2.115 3.225 5.125 4.523.716.309 1.275.494 1.71.632.718.229 1.371.197 1.888.12.576-.086 1.775-.725 2.026-1.425.249-.7.249-1.3.174-1.425-.075-.125-.274-.2-.574-.35z"/></svg>
+        <span>Tirar dúvida agora</span>
+      </a>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>
+          <span class="fq-num">01</span>
+          <span class="fq-q">A instalação é paga à parte?</span>
+          <span class="fq-arrow">+</span>
+        </summary>
+        <div class="fq-a">Não. A instalação é <strong>inclusa no plano</strong>. Nosso técnico vai até o endereço que você indicar — casa, trabalho ou garagem. Sem furo no painel, sem dano no veículo.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="fq-num">02</span>
+          <span class="fq-q">Tem fidelidade ou multa pra cancelar?</span>
+          <span class="fq-arrow">+</span>
+        </summary>
+        <div class="fq-a">Zero fidelidade. Você pode cancelar <strong>a qualquer momento</strong> sem pagar multa. Se não estiver satisfeito, sai. A gente trabalha pra você ficar por qualidade, não por contrato.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="fq-num">03</span>
+          <span class="fq-q">A cobertura atende todo o Brasil?</span>
+          <span class="fq-arrow">+</span>
+        </summary>
+        <div class="fq-a">Sim. A MCTecnologias oferece cobertura em todo o território brasileiro<strong> permitindo acompanhar seu veículo em diferentes regiões do país,</strong>. Seu veículo continua aparecendo no mapa.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="fq-num">04</span>
+          <span class="fq-q">Em caso de furto, vocês recuperam o veículo?</span>
+          <span class="fq-arrow">+</span>
+        </summary>
+        <div class="fq-a">Nós <strong>fornecemos a localização em tempo real</strong> para você e para a polícia. O acionamento da autoridade fica por conta do cliente, mas damos todo suporte com o endereço exato, trajeto e histórico.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="fq-num">05</span>
+          <span class="fq-q">Quanto tempo demora a instalação?</span>
+          <span class="fq-arrow">+</span>
+        </summary>
+        <div class="fq-a">Em média <strong>40 a 60 minutos</strong>. Agendamos um horário que funcione pra você. Ao final, entregamos o login e já sai com o carro rastreado.</div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="fq-num">06</span>
+          <span class="fq-q">Tem desconto pra frota?</span>
+          <span class="fq-arrow">+</span>
+        </summary>
+        <div class="fq-a">Sim. Consulte condições <strong>5 veículos</strong> já começamos com desconto progressivo. Frotas grandes (20+) têm condições especiais. Fale com nosso comercial pra proposta personalizada.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== CTA FINAL ====================== -->
+<section id="contato" class="section cta-final">
+  <div class="cta-inner">
+    <div class="cta-mark">
+      <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+        <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1" opacity=".3"/>
+        <circle cx="30" cy="30" r="20" stroke="currentColor" stroke-width="1" opacity=".5"/>
+        <circle cx="30" cy="30" r="12" stroke="currentColor" stroke-width="1" opacity=".7"/>
+        <circle cx="30" cy="30" r="5" fill="currentColor"/>
+      </svg>
+    </div>
+
+    <div class="sec-label center">[ 08 ] FALE CONOSCO</div>
+
+    <h2 class="cta-title">
+      <span>Proteja sua frota hoje.</span>
+      <em>Sem enrolação.</em>
+    </h2>
+
+    <p class="cta-desc">Fale com nossa equipe e receba uma proposta personalizada em minutos. Humano do outro lado — não é bot.</p>
+
+    <div class="cta-contact-grid">
+      <div class="cc-item">
+        <div class="cc-label">ATENDIMENTO</div>
+        <div class="cc-val">Seg–Sex <strong>08h às 18h</strong></div>
+        <div class="cc-val">Sábado <strong>08h ao meio-dia</strong></div>
+      </div>
+      <div class="cc-item">
+        <div class="cc-label">TELEFONE / WHATSAPP</div>
+        <a href="tel:+5567992124996" class="cc-val link"><strong>(67) 99212-4996</strong></a>
+      </div>
+      <div class="cc-item">
+        <div class="cc-label">E-MAIL</div>
+        <a href="mailto:adm@mctecnologias.com.br" class="cc-val link"><strong>adm@mctecnologias.com.br</strong></a>
+      </div>
+      <div class="cc-item">
+        <div class="cc-label">ENDEREÇO</div>
+        <div class="cc-val">Rua Distrito Federal, 206 — Frente</div>
+        <div class="cc-val"><strong>Endereço informado pela MCTecnologias</strong></div>
+      </div>
+    </div>
+
+    <a href="https://wa.me/5567992124996" class="btn-primary btn-giant" target="_blank" rel="noopener noreferrer">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 0C5.382 0 .007 5.377.007 12.026c0 2.123.554 4.189 1.609 6.015L0 24l6.104-1.598A12.03 12.03 0 0012.031 24c6.649 0 12.023-5.377 12.023-12.026S18.68 0 12.031 0zm5.489 14.428c-.3-.15-1.775-.876-2.05-.975-.275-.1-.475-.15-.675.15s-.775.975-.95 1.175-.35.225-.65.075c-.3-.15-1.265-.466-2.41-1.488-.89-.794-1.491-1.774-1.666-2.074s-.019-.462.132-.611c.136-.134.3-.35.45-.524.15-.175.2-.3.3-.5.1-.2.05-.374-.025-.524-.075-.15-.675-1.626-.925-2.225-.243-.584-.49-.505-.675-.514-.175-.009-.375-.011-.575-.011-.2 0-.525.074-.8.374s-1.05 1.025-1.05 2.5 1.075 2.9 1.225 3.1c.15.2 2.115 3.225 5.125 4.523.716.309 1.275.494 1.71.632.718.229 1.371.197 1.888.12.576-.086 1.775-.725 2.026-1.425.249-.7.249-1.3.174-1.425-.075-.125-.274-.2-.574-.35z"/></svg>
+      <span>Falar pelo WhatsApp agora</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <div class="cta-guarantee">
+      <span>◉ Resposta em minutos</span>
+      <span>◉ Sem compromisso</span>
+      <span>◉ Proposta personalizada</span>
+    </div>
+  </div>
+</section>
+
+<!-- ====================== FOOTER ====================== -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="brand-mark">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="1.5" opacity=".3"/>
+          <circle cx="16" cy="16" r="9" stroke="currentColor" stroke-width="1.5" opacity=".6"/>
+          <circle cx="16" cy="16" r="3" fill="currentColor"/>
+          <path d="M16 2v4M16 26v4M2 16h4M26 16h4" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="footer-brand-text">
+        <strong>MC<em>TECNOLOGIAS</em></strong>
+        <p>Rastreamento veicular para acompanhar e proteger o que é importante para você.</p>
+      </div>
+    </div>
+
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h5>Navegação</h5>
+        <a href="#servicos">Serviços</a>
+        <a href="#tecnologia">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#app">Plataforma</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contato</h5>
+        <a href="https://wa.me/5567992124996" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="tel:+5567992124996">Telefone: (67) 99212-4996</a>
+        <a href="mailto:adm@mctecnologias.com.br">E-mail</a>
+        <span>Rua Distrito Federal, 206 — Frente</span>
+      </div>
+      <div class="footer-col">
+        <h5>Horário</h5>
+        <span>Seg–Sex 08h–18h</span>
+        <span>Sábado 08h–12h</span>
+        <span class="online">● Central 24h ativa</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="fb-copy">© <span id="yr"></span> MCTecnologias · Todos os direitos reservados</div>
+    
+    <div class="fb-made">Rastreamento veicular</div>
+  </div>
+</footer>
+
+<!-- WhatsApp floating button -->
+<a href="https://wa.me/5567992124996" class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 0C5.382 0 .007 5.377.007 12.026c0 2.123.554 4.189 1.609 6.015L0 24l6.104-1.598A12.03 12.03 0 0012.031 24c6.649 0 12.023-5.377 12.023-12.026S18.68 0 12.031 0zm5.489 14.428c-.3-.15-1.775-.876-2.05-.975-.275-.1-.475-.15-.675.15s-.775.975-.95 1.175-.35.225-.65.075c-.3-.15-1.265-.466-2.41-1.488-.89-.794-1.491-1.774-1.666-2.074s-.019-.462.132-.611c.136-.134.3-.35.45-.524.15-.175.2-.3.3-.5.1-.2.05-.374-.025-.524-.075-.15-.675-1.626-.925-2.225-.243-.584-.49-.505-.675-.514-.175-.009-.375-.011-.575-.011-.2 0-.525.074-.8.374s-1.05 1.025-1.05 2.5 1.075 2.9 1.225 3.1c.15.2 2.115 3.225 5.125 4.523.716.309 1.275.494 1.71.632.718.229 1.371.197 1.888.12.576-.086 1.775-.725 2.026-1.425.249-.7.249-1.3.174-1.425-.075-.125-.274-.2-.574-.35z"/></svg>
+  <span class="wa-pulse"></span>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
